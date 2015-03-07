@@ -1,7 +1,10 @@
 # Advisement App Progress News
 ***
 # QA - Needed Revisions
-
+1. Student Database - ID Number column first
+2. Add Student - ID Number text box shouldn't have an arrow up/down for numbers
+3. Add Elective Error after clicking submit
+ 
 ## Completed
 
 ***
