@@ -1,5 +1,10 @@
 # Advisement App Progress News
 ***
+# QA - Needed Revisions
+
+## Completed
+
+***
 # Functional Requirements
 ## Working
 none
