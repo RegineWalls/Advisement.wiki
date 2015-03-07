@@ -14,17 +14,18 @@
 ***
 # Functional Requirements
 ## Working
-none
+6. DISCS Student Information Data Edit Module
+9. DISCS Student Information Data Entry Module
 ## Not Working
 1. Available Electives Viewer (For Specific Student)
 2. Student Advisement List Viewer
 3. DISCS Track or Specialization Available Electives Viewer
 4. Class Elective Data Edit Module
 5. DISCS Track/Specialization Data Edit Module
-6. DISCS Student Information Data Edit Module
+
 7. Student Track/Specialization Progress Viewer
 8. Class Elective Data Entry Module
-9. DISCS Student Information Data Entry Module
+9a. Student Data Entry (CSV import button - Related to #11)
 10. DISCS Track/Specialization Data Entry Module
 11. Batch Import Function
 12. System Data Backup Module
