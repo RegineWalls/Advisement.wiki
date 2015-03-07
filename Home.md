@@ -4,6 +4,10 @@
 1. Student Database - ID Number column first
 2. Add Student - ID Number text box shouldn't have an arrow up/down for numbers
 3. Add Elective Error after clicking submit
+4. View individual Student - Needs table of taken electives (AISIS view)
+5. Search function for student database
+6. Elective Database - table of electives shows track of electives
+
  
 ## Completed
 
