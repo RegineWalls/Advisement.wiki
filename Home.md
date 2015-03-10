@@ -10,20 +10,20 @@
 
 ***
 # Functional Requirements
-## Working
+## Implemented
 6. DISCS Student Information Data Edit Module
 9. DISCS Student Information Data Entry Module
+8. Class Elective Data Entry Module
+11. Batch Import Function
 
-## Not Working
+## To Do
 1. Available Electives Viewer (For Specific Student)
 2. Student Advisement List Viewer
 3. DISCS Track or Specialization Available Electives Viewer
 4. Class Elective Data Edit Module
 5. DISCS Track/Specialization Data Edit Module
 7. Student Track/Specialization Progress Viewer
-8. Class Elective Data Entry Module
 10. DISCS Track/Specialization Data Entry Module
-11. Batch Import Function
 12. System Data Backup Module
 13. Student Advisement Attendance Tracking
 14. Prerequisite “Tree” Diagram generator
