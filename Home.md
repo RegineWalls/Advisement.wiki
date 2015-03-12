@@ -7,6 +7,7 @@
 5. Search function for student database
  
 ## Completed
+5. Search function for student database
 
 ***
 # Functional Requirements
@@ -15,6 +16,7 @@
 9. DISCS Student Information Data Entry Module
 8. Class Elective Data Entry Module
 11. Batch Import Function
+19. Admin User Sign-up and Log-in
 
 ## To Do
 1. Available Electives Viewer (For Specific Student)
