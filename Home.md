@@ -7,6 +7,7 @@
 ## Completed
 3. Add Elective Error after clicking submit
 5. Search function for student database
+6. View individual Elective error
 
 ***
 # Functional Requirements
