@@ -3,6 +3,7 @@
 # QA - Needed Revisions
 2. Add Student - ID Number text box shouldn't have an arrow up/down for numbers
 4. View individual Student - Needs table of taken electives (AISIS view)
+7. Edit student auto redirects to show
  
 ## Completed
 3. Add Elective Error after clicking submit
