@@ -4,6 +4,7 @@
 2. Add Student - ID Number text box shouldn't have an arrow up/down for numbers
 4. View individual Student - Needs table of taken electives (AISIS view)
 7. Edit student auto redirects to show
+8. Student ID Number needs to be string instead of int - not a needed numerical value; ID #s that start with 0 become 5 digits when added
  
 ## Completed
 3. Add Elective Error after clicking submit
